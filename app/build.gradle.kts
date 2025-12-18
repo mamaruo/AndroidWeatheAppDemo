@@ -28,6 +28,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         
         buildConfigField("String", "WEATHER_API_KEY", "\"${localProperties.getProperty("weather_api_key", "")}\"")
+        buildConfigField("String", "COPYRIGHT_STATEMENT", "\"${localProperties.getProperty("copyright_statment", "2023110224 mamaruo")}\"")
     }
     
     buildFeatures {

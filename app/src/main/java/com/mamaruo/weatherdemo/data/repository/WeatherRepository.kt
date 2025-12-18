@@ -46,7 +46,7 @@ class WeatherRepository(private val context: Context) {
         if (query.isBlank()) return emptyList()
         val lowerQuery = query.lowercase()
         return getCities().filter {
-            it.fullName.lowercase().contains(lowerQuery) ||
+            it.fullName.contains(lowerQuery) ||
             it.pinyin.lowercase().contains(lowerQuery)
         }.take(50)
     }
