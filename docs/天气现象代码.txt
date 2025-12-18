@@ -1,0 +1,41 @@
+代码	中文	图标名（均附加_48px）
+0	晴  sunny
+1	晴  sunny
+2	晴  sunny
+3	晴  sunny
+4	多云    partly_cloudy_day
+5	晴间多云    partly_cloudy_day
+6	晴间多云    partly_cloudy_day
+7	大部多云    partly_cloudy_day
+8	大部多云    partly_cloudy_day
+9	阴  cloud
+10	阵雨    rainy
+11	雷阵雨  thunderstorm
+12	雷阵雨伴有冰雹  weather_hail
+13	小雨    rainy
+14	中雨    rainy
+15	大雨    rainy
+16	暴雨    rainy
+17	大暴雨  rainy
+18	特大暴雨    rainy
+19	冻雨    rainy
+20	雨夹雪  rainy_snow
+21	阵雪    weather_snowy
+22	小雪    weather_snowy
+23	中雪    weather_snowy
+24	大雪    weather_snowy
+25	暴雪    weather_snowy
+26	浮尘    snowing_heavy
+27	扬沙    snowing_heavy
+28	沙尘暴  snowing_heavy
+29	强沙尘暴    snowing_heavy
+30	雾  foggy
+31	霾  dehaze
+32	风  wind
+33	大风    wind
+34	飓风    wind
+35	热带风暴    cyclone
+36	龙卷风  tornado
+37	冷
+38	热
+99	未知
